@@ -19,7 +19,7 @@
 - No Meeting 11-24-2026
 
 ### December
-- [December 1]
+- [December 1](12-01-2026.md)
 
 ---
 
