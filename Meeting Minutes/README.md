@@ -16,6 +16,10 @@
 ### November
 - [November 3](11-2026/11-03-2026.md)
 - [November 17](11-2026/11-17-2026.md)
+- No Meeting 11-24-2026
+
+### December
+- [December 1]
 
 ---
 
