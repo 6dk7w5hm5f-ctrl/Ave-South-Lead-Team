@@ -2,7 +2,7 @@
 
 **Fall 2026**
 
-| Date | Devotional Leader |
+| Meeting Date | Devotional Leader |
 |---|---|
 | Sept 15 | Reid |
 | Sept 22 | *Meeting Canceled* |
@@ -11,19 +11,20 @@
 | Oct 13 | *Fall Break — no meeting* |
 | Oct 20 | Ben |
 | Oct 27 | Maliyah |
-| Nov 3 | Jonathan |
-| Nov 10 | Katie |
+| Nov 3 | Katie |
+| Nov 10 | *No Meeting - UNITE* |
 | Nov 17 | Emily |
 | Nov 24 | *Thanksgiving Break — no meeting* |
 | Dec 1 | Ella |
 
 **Spring 2027 (Tentative)**
 
-| Date | Devotional Leader |
+| Meeting Date | Devotional Leader |
 |---|---|
-| Jan 19 | Rachel |
-| Jan 26 | Zach |
-| February 2 | Tyler |
+| Jan 19 | Jonathan |
+| Jan 26 | Rachel |
+| February 2 | Zach |
+| February 9 | Tyler
 
 ---
 
